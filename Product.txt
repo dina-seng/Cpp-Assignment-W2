@@ -1,0 +1,5 @@
+Product List : 
+Pepsi- $ 6.25
+CocaCola- $ 1.5
+Sting- $ 2
+Total Price = $ 9.75
